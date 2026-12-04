@@ -23,11 +23,14 @@ On successful completion of this course, learners should be able to:
 
 | Outcome | Description |
 |---|---|
-| CO1 | Understand the fundamentals and architecture of Puppet. |
-| CO2 | Demonstrate configuration-management skills using Puppet. |
-| CO3 | Install and configure Nagios for continuous monitoring. |
+| CO1 | Understand the basics of Puppet. |
+| CO2 | Demonstrate configuration management skills using Puppet. |
+| CO3 | Learn how to install and configure Nagios for continuous monitoring. |
+| CO4 | Understand and implement infrastructure automation using Terraform. |
+| CO5 | Describe the fundamentals of Ansible and its installation process. |
+| CO6 | Construct Ansible playbooks to automate multiple system administration tasks. |
 
-The remaining units extend these foundations through Terraform-based Infrastructure as Code and Ansible automation, including cloud application deployment.
+The complete unit-wise syllabus, all 15 practical experiments, and the prescribed references are documented in [SYLLABUS.md](SYLLABUS.md).
 
 ---
 
@@ -135,6 +138,30 @@ The remaining units extend these foundations through Terraform-based Infrastruct
 - Ansible-based application deployment on AWS.
 
 **What you should be able to do:** Develop structured playbooks and roles, use variables and handlers, and automate an application deployment workflow on AWS.
+
+---
+
+## Practical Experiments
+
+The course syllabus specifies 15 practical experiments:
+
+1. Install and configure a virtualization platform using Oracle VirtualBox; import Puppet and Ansible learning VMs.
+2. Install Puppet on a virtual machine and perform basic configuration tasks.
+3. Create and apply Puppet manifests to manage system resources.
+4. Create and deploy custom Puppet modules in a simulated environment.
+5. Configure Puppet Master and Agent communication and certificate exchange.
+6. Use Facter and templates for dynamic resource management with Puppet.
+7. Install Nagios Core on CentOS/Ubuntu and configure basic host and service monitoring.
+8. Create and integrate custom Bash or Python Nagios plugins.
+9. Monitor Apache/Nginx web-server status, services, and logs using Nagios.
+10. Manage hosts, services, comments, and alerts through the Nagios web interface.
+11. Install Ansible, create inventories, and run basic ad-hoc commands.
+12. Write and execute Ansible playbooks for package installation and service configuration.
+13. Deploy a sample web application to an AWS EC2 instance using Ansible.
+14. Install Terraform and provision cloud infrastructure using basic configuration files.
+15. Combine Terraform and Ansible for end-to-end infrastructure provisioning and configuration.
+
+See [SYLLABUS.md](SYLLABUS.md) for the full experiment descriptions and reference books.
 
 ---
 
