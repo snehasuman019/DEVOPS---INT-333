@@ -219,7 +219,27 @@ DEVOPS---INT-333/
     └── Practicals/
 \`\`\`
 
-*The folders and files above describe the planned learning structure; practical examples will be added as the repository is developed.*
+*The unit folders contain the study notes and practical guides. Additional lab evidence and environment-specific walkthroughs can be added as the course progresses.*
+
+## Unit Study Guides
+
+| Unit | Main topic | Study notes | Practical guide |
+|---|---|---|---|
+| I | Puppet Basics | [Notes](Unit-1-Puppet-Basics/Notes.md) | [Practicals](Unit-1-Puppet-Basics/Practicals/README.md) |
+| II | Advanced Puppet | [Notes](Unit-2-Advanced-Puppet/Notes.md) | [Practicals](Unit-2-Advanced-Puppet/Practicals/README.md) |
+| III | Nagios Monitoring | [Notes](Unit-3-Nagios-Monitoring/Notes.md) | [Practicals](Unit-3-Nagios-Monitoring/Practicals/README.md) |
+| IV | Infrastructure as Code with Terraform | [Notes](Unit-4-Terraform-IaC/Notes.md) | [Practicals](Unit-4-Terraform-IaC/Practicals/README.md) |
+| V | Introduction to Ansible | [Notes](Unit-5-Ansible-Basics/Notes.md) | [Practicals](Unit-5-Ansible-Basics/Practicals/README.md) |
+| VI | Advanced Ansible | [Notes](Unit-6-Advanced-Ansible/Notes.md) | [Practicals](Unit-6-Advanced-Ansible/Practicals/README.md) |
+
+Additional references:
+- [Puppet architecture](Unit-1-Puppet-Basics/Architecture.md)
+- [Puppet installation](Unit-1-Puppet-Basics/Installation.md)
+- [Nagios installation and configuration](Unit-3-Nagios-Monitoring/Installation-and-Configuration.md)
+- [Terraform commands](Unit-4-Terraform-IaC/Commands.md)
+- [Ansible inventory and commands](Unit-5-Ansible-Basics/Inventory-and-Commands.md)
+- [Advanced Ansible playbook examples](Unit-6-Advanced-Ansible/Playbooks.md)
+- [Ansible AWS deployment lab](Unit-6-Advanced-Ansible/AWS-Deployment/README.md)
 
 ---
 
